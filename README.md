@@ -112,8 +112,8 @@ Os limites vêm da documentação de cada fornecedor e podem mudar. Confira ante
 | Instrumento | Descrição | Quando |
 |---|---|---|
 | **P1** | Prova sobre fundamentos e chave-valor | Encontro 7 |
-| **Avaliação 2** | Projeto técnico com banco NoSQL, entregue e apresentado | Encontros 19 e 20 |
-| **P3** | Prova de recuperação, 15 questões objetivas | Sábado reserva, se o calendário permitir |
+| **P2** | Projeto técnico com banco NoSQL, entregue e apresentado | Encontros 19 e 20 |
+| **P3** | Prova Substitutiva, 15 questões objetivas | Sábado reserva, se o calendário permitir |
 
 Os trabalhos também alimentam o Portfólio Digital do aluno.
 
